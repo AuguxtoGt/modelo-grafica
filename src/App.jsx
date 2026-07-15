@@ -101,8 +101,8 @@ function HeroGeometric({
   badge = "Sua Gráfica Expressa em Belo Horizonte",
   title1 = "Banners, Lonas e Adesivos",
   title2 = "Prontos em até 1 Hora",
-  ctaText = "Solicitar Orçamento via WhatsApp",
-  ctaLink = "https://wa.me/5531999252599?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento%20rápido.",
+  ctaText = "Solicitar Orçamento",
+  ctaLink = "#",
 }) {
   const fadeUpVariants = {
     hidden: { opacity: 0, y: 30 },
@@ -118,7 +118,7 @@ function HeroGeometric({
   };
 
   return (
-    <div className="relative min-h-screen w-full flex items-center justify-center overflow-hidden bg-[#030303]">
+    <div className="relative min-h-[82vh] w-full flex items-center justify-center overflow-hidden bg-[#030303]">
       {/* Background Gradients */}
       <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/[0.04] via-transparent to-rose-500/[0.03] blur-3xl pointer-events-none" />
 
@@ -485,7 +485,7 @@ export default function App() {
   // Navbar Scroll Transition (Appears only after Hero section)
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > window.innerHeight - 150) {
+      if (window.scrollY > window.innerHeight * 0.7) {
         setScrollActive(true);
       } else {
         setScrollActive(false);
@@ -548,12 +548,10 @@ export default function App() {
 
           <div>
             <a 
-              href="https://wa.me/5531999252599?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento%20rápido."
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#orcamento"
               className="btn-magnetic btn-slide inline-flex items-center justify-center text-[10px] font-mono tracking-widest uppercase border border-midnight px-5 py-2.5 rounded-full text-midnight hover:text-white transition-colors duration-300"
             >
-              Falar no WhatsApp
+              Falar Conosco
             </a>
           </div>
         </div>
@@ -564,8 +562,8 @@ export default function App() {
         badge="Sua Gráfica Expressa em Belo Horizonte"
         title1="Impressões Rápidas e Banners"
         title2="Prontos em até 1 Hora"
-        ctaText="Falar no WhatsApp"
-        ctaLink="https://wa.me/5531999252599?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento%20rápido."
+        ctaText="Solicitar Orçamento"
+        ctaLink="#orcamento"
       />
 
       {/* C. FEATURE STEPS SECTION (White background) */}
@@ -860,23 +858,21 @@ export default function App() {
             <br /><span className="italic font-light text-gold">em tempo recorde?</span>
           </h2>
           <p className="text-slate-400 text-sm max-w-lg mx-auto mb-12 leading-relaxed font-light">
-            Banners, lonas e adesivos prontos em até 1 hora. Fale diretamente com nossa equipe no WhatsApp, envie sua arte e garanta sua entrega expressa sem atrasos.
+            Banners, lonas e adesivos prontos em tempo recorde. Fale diretamente com nossa equipe comercial, envie sua arte e garanta sua entrega expressa sem atrasos.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <a 
-              href="https://wa.me/5531999252599?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento%20rápido."
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#"
               className="btn-magnetic px-8 py-4 bg-white text-black hover:bg-slate-100 font-mono text-xs uppercase tracking-widest rounded-full font-bold shadow-xl flex items-center gap-3"
             >
               Falar no WhatsApp
               <ArrowRight size={14} />
             </a>
             <a 
-              href="mailto:arte@graficaexpresso.com.br"
+              href="#"
               className="btn-magnetic px-8 py-4 border border-slate-700 hover:border-slate-500 text-slate-300 font-mono text-xs uppercase tracking-widest rounded-full"
             >
-              arte@graficaexpresso.com.br
+              contato@suagrafica.com.br
             </a>
           </div>
         </div>
@@ -939,10 +935,10 @@ export default function App() {
           <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-6 text-[10px] font-mono text-slate-700">
             <div className="flex flex-col gap-1.5 text-center md:text-left">
               <span>© {new Date().getFullYear()} Gráfica Expresso. Todos os direitos reservados.</span>
-              <span>Rua João Magela Luz, 42 - Céu Azul, Belo Horizonte - MG | Seg - Sex: 9h às 18h</span>
+              <span>Belo Horizonte - MG | Horário de atendimento: Seg - Sex: 9h às 18h</span>
             </div>
             <div className="flex flex-col gap-1 text-center md:text-right">
-              <span>(31) 9 9925-2599 | arte@graficaexpresso.com.br</span>
+              <span>(31) 99999-9999 | contato@suagrafica.com.br</span>
               <span>Equipamentos Mimaki & Konica Minolta · Calibração de Cores Espectral</span>
             </div>
           </div>
